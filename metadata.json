@@ -1,0 +1,7 @@
+{
+  "name": "Photo Landmark Narrator",
+  "description": "",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
